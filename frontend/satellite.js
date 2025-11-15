@@ -1,5 +1,5 @@
 // satellite.js
-const apiKey = '4f4333e225e37f4e826ee7ee1d3afc80';
+const apiKey = '3a4a9e6c7bb8d4345240ded2d26f10a8';
 
 
 const map = L.map('map').setView([20.5937, 78.9629], 5); // India center

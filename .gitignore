@@ -1,0 +1,15 @@
+# Python virtual environment
+backend/.venv/
+.venv/
+
+# Cache files
+__pycache__/
+
+# ML model files
+*.pkl
+
+# VS Code settings
+.vscode/
+
+# OS files
+Thumbs.db
